@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery | Avinash Kottakota</title>
+<meta name="description" content="Avinash Kottakota: CS and Data Science at Pitt, AI/ML engineer at the AWS Cloud Innovation Center.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-root="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="bar-inner">
+    <a class="logo" href="index.html">Avinash Kottakota</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="experience.html">Experience</a>
+      <a href="projects.html">Projects</a>
+      <a href="gallery.html" aria-current="page">Gallery</a>
+    </nav>
+    <div class="tools">
+      <a href="https://www.linkedin.com/in/avinash-kottakota" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="https://github.com/Avicado21" aria-label="GitHub" title="GitHub"><i class="bi bi-github"></i></a>
+      <a href="assets/Kottakota_Resume.pdf" aria-label="Resume (PDF)" title="Resume (PDF)"><i class="bi bi-file-earmark-person"></i></a>
+      <button type="button" class="search-open" aria-label="Search the site" title="Search (press /)"><i class="bi bi-search"></i></button>
+    </div>
+  </div>
+</header>
+<main id="main" class="gallery">
+  <h1 class="page-title">Gallery</h1>
+  <div class="shots">
+  <figure class="shot">
+    <button type="button" class="shot-open" data-i="0" aria-label="View larger: Sketching Wardrobe Wizard&#x27;s screens and wizard animation stages at the start of the MLH Hacktoberfest Hack Day."><img src="assets/img/gallery/hacktoberfest-whiteboard.jpg" alt="Avi standing next to a whiteboard sketch of the Wardrobe Wizard app flow" loading="lazy"></button>
+    <figcaption>Sketching Wardrobe Wizard&#x27;s screens and wizard animation stages at the start of the MLH Hacktoberfest Hack Day. <em>October 2026</em></figcaption>
+  </figure>
+  <figure class="shot">
+    <button type="button" class="shot-open" data-i="1" aria-label="View larger: Wardrobe Wizard takes Best Open-Source AI Project at the MLH Hacktoberfest Hack Day."><img src="assets/img/gallery/hacktoberfest.jpg" alt="Avi and his teammate holding prizes in front of a winner slide" loading="lazy"></button>
+    <figcaption>Wardrobe Wizard takes Best Open-Source AI Project at the MLH Hacktoberfest Hack Day. <em>October 2026</em></figcaption>
+  </figure>
+  <figure class="shot">
+    <button type="button" class="shot-open" data-i="2" aria-label="View larger: Showing LivingSpaces with my teammates at the BNY Emerging Innovators Hackathon."><img src="assets/img/gallery/bny-hackathon.jpg" alt="Avi and two teammates holding up a laptop showing their project" loading="lazy"></button>
+    <figcaption>Showing LivingSpaces with my teammates at the BNY Emerging Innovators Hackathon. <em>October 2026</em></figcaption>
+  </figure>
+  <figure class="shot">
+    <button type="button" class="shot-open" data-i="3" aria-label="View larger: At the PaTTAN Data Literacy Action Summit, where I led a breakout session for K–12 teachers."><img src="assets/img/gallery/pattan-summit.jpg" alt="Avi giving a thumbs up next to a PaTTAN banner" loading="lazy"></button>
+    <figcaption>At the PaTTAN Data Literacy Action Summit, where I led a breakout session for K–12 teachers. <em>October 2026</em></figcaption>
+  </figure>
+  <figure class="shot">
+    <button type="button" class="shot-open" data-i="4" aria-label="View larger: With fellow interns at the Pitt Cloud Innovation Center."><img src="assets/img/gallery/cic-team.jpg" alt="Avi and three fellow interns posing by a Pitt Cloud Innovation Center banner" loading="lazy"></button>
+    <figcaption>With fellow interns at the Pitt Cloud Innovation Center. <em>Summer 2026</em></figcaption>
+  </figure>
+  <figure class="shot">
+    <button type="button" class="shot-open" data-i="5" aria-label="View larger: At my desk at the CIC, working through the OLC Quality Scorecard."><img src="assets/img/gallery/cic-desk.jpg" alt="Avi at his desk, working on a course review scorecard" loading="lazy"></button>
+    <figcaption>At my desk at the CIC, working through the OLC Quality Scorecard. <em>Summer 2026</em></figcaption>
+  </figure>
+  </div>
+</main>
+<dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+  <button type="button" class="lb-close" aria-label="Close">Close</button>
+  <button type="button" class="lb-nav lb-prev" aria-label="Previous photo"><i class="bi bi-chevron-left"></i></button>
+  <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+  <button type="button" class="lb-nav lb-next" aria-label="Next photo"><i class="bi bi-chevron-right"></i></button>
+</dialog>
+<div class="search" id="search" role="dialog" aria-modal="true" aria-label="Search" hidden>
+  <div class="search-inner">
+    <div class="search-row">
+      <i class="bi bi-search" aria-hidden="true"></i>
+      <input id="search-input" type="search" placeholder="Search projects and experience" autocomplete="off" aria-label="Search">
+      <button type="button" class="search-close" aria-label="Close search">Close</button>
+    </div>
+    <ol class="search-results" id="search-results"></ol>
+  </div>
+</div>
+<script src="assets/js/search-index.js"></script>
+<script src="assets/js/search.js"></script>
+<script src="assets/js/gallery.js"></script>
+</body>
+</html>

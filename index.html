@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avinash Kottakota</title>
+<meta name="description" content="Avinash Kottakota: CS and Data Science at Pitt, AI/ML engineer at the AWS Cloud Innovation Center.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-root="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="bar-inner">
+    <a class="logo" href="index.html">Avinash Kottakota</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="experience.html">Experience</a>
+      <a href="projects.html">Projects</a>
+      <a href="gallery.html">Gallery</a>
+    </nav>
+    <div class="tools">
+      <a href="https://www.linkedin.com/in/avinash-kottakota" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="https://github.com/Avicado21" aria-label="GitHub" title="GitHub"><i class="bi bi-github"></i></a>
+      <a href="assets/Kottakota_Resume.pdf" aria-label="Resume (PDF)" title="Resume (PDF)"><i class="bi bi-file-earmark-person"></i></a>
+      <button type="button" class="search-open" aria-label="Search the site" title="Search (press /)"><i class="bi bi-search"></i></button>
+    </div>
+  </div>
+</header>
+<main id="main" class="home">
+  <img class="portrait" src="assets/img/headshot.jpg" onerror="this.onerror=null;this.src='assets/img/headshot-placeholder.svg'" alt="Portrait of Avinash Kottakota" width="220" height="220">
+  <h1 class="home-name">Avinash Kottakota</h1>
+  <div class="bio">
+      <p>I'm a senior in the University of Pittsburgh's David C. Frederick Honors College, studying Computer Science and Data Science (B.S. expected May 2027). I work as an AI/ML engineer at Pitt's AWS Cloud Innovation Center, where I built <a href='projects/canvas-olc-insights.html'>Canvas OLC Insights</a>, an AI course-review tool now in production for Pitt EDGE.</p>
+      <p>Most of my work is applied AI: agent pipelines on AWS, measuring model output against human judgment, and self-hosting open-weight models on research GPUs. I write mostly Python, TypeScript, SQL, and C, and build on Lambda, Step Functions, DynamoDB, and Bedrock.</p>
+      <p>I'm also a TA and peer tutor for Pitt's intro CS and theory courses, and the sole developer of the flight simulator for Pitt's rocketry club. When I'm not building something, I like to draw, play video games, and work out. If you're working on something in these areas, I'd be glad to talk.</p>
+  </div>
+  <hr>
+  <ul class="pills" aria-label="Contact">
+    <li><a class="pill" href="mailto:AviKingWorks@gmail.com"><i class="bi bi-envelope" aria-hidden="true"></i>Email</a></li>
+    <li><a class="pill" href="https://github.com/Avicado21"><i class="bi bi-github" aria-hidden="true"></i>GitHub</a></li>
+    <li><a class="pill" href="https://www.linkedin.com/in/avinash-kottakota"><i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn</a></li>
+    <li><a class="pill" href="assets/Kottakota_Resume.pdf"><i class="bi bi-file-earmark-person" aria-hidden="true"></i>Resume</a></li>
+  </ul>
+  <figure class="video">
+    <div class="video-frame" data-video="ZKsMwNyFt4c">
+      <a class="video-play" href="https://www.youtube.com/watch?v=ZKsMwNyFt4c" aria-label="Play Pitt Digital's video about Canvas OLC Insights">
+        <img src="assets/img/video-poster.jpg" alt="" width="1280" height="739" loading="lazy">
+        <span class="play-btn" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
+      </a>
+    </div>
+    <figcaption>Pitt Digital's video on how I built Canvas OLC Insights. <a href="https://www.digital.pitt.edu/news/success-stories/hours-minutes-pitt-cic-builds-ai-reviewer-online-course-quality">Read the full story</a>.</figcaption>
+  </figure>
+</main>
+<div class="search" id="search" role="dialog" aria-modal="true" aria-label="Search" hidden>
+  <div class="search-inner">
+    <div class="search-row">
+      <i class="bi bi-search" aria-hidden="true"></i>
+      <input id="search-input" type="search" placeholder="Search projects and experience" autocomplete="off" aria-label="Search">
+      <button type="button" class="search-close" aria-label="Close search">Close</button>
+    </div>
+    <ol class="search-results" id="search-results"></ol>
+  </div>
+</div>
+<script src="assets/js/search-index.js"></script>
+<script src="assets/js/search.js"></script>
+<script src="assets/js/video.js"></script>
+</body>
+</html>

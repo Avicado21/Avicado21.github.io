@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pptxtractionXL | Avinash Kottakota</title>
+<meta name="description" content="A two-pass pipeline that reads lecture slides with text and vision models and labels the concepts they teach. It reached 0.62 F1 against human annotators across 168 lectures.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-root="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="bar-inner">
+    <a class="logo" href="../index.html">Avinash Kottakota</a>
+    <nav class="nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../experience.html">Experience</a>
+      <a href="../projects.html" aria-current="page">Projects</a>
+      <a href="../gallery.html">Gallery</a>
+    </nav>
+    <div class="tools">
+      <a href="https://www.linkedin.com/in/avinash-kottakota" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="https://github.com/Avicado21" aria-label="GitHub" title="GitHub"><i class="bi bi-github"></i></a>
+      <a href="../assets/Kottakota_Resume.pdf" aria-label="Resume (PDF)" title="Resume (PDF)"><i class="bi bi-file-earmark-person"></i></a>
+      <button type="button" class="search-open" aria-label="Search the site" title="Search (press /)"><i class="bi bi-search"></i></button>
+    </div>
+  </div>
+</header>
+<main id="main" class="detail">
+  <p class="back"><a href="../projects.html">All projects</a></p>
+  <h1>pptxtractionXL</h1>
+  <p class="detail-sub">LLM concept extraction from lecture slides</p>
+  <p class="published">Published <em>Fall 2026</em></p>
+  <a class="detail-shot" href="../assets/img/projects/pptxtractionxl.png"><img class="detail-thumb" src="../assets/img/projects/pptxtractionxl.png" alt="A sample lecture slide on virtual memory with extracted concepts highlighted: green where the annotator agrees, amber where only the pipeline tagged a term, dashed where the pipeline missed one"></a>
+  <p class="context">CS Capstone, team lead, 3-person team</p>
+  <p>pptxtractionXL extracts the concepts taught in a lecture deck. A text pass and a vision pass each propose concepts, and the pipeline keeps what they agree on, writing BIO/CoNLL annotations. We self-hosted and benchmarked seven open-weight models (7B to 31B) with vLLM on L40S and Blackwell GPUs through SLURM. The final pipeline reached 0.62 mean F1 against human annotators (computed per lecture deck, then averaged) across 168 lectures in nine computer science courses. Along the way I traced a structured-output setting the server was silently ignoring, and added 68 automated tests.</p>
+  <p class="stack"><span>Built with</span> Python, vLLM, SLURM, Gemma 4 31B (text pass), Qwen3-VL-30B (vision pass)</p>
+  <figure class="arch"><a href="../assets/img/projects/pptxtractionxl-pipeline.png"><img src="../assets/img/projects/pptxtractionxl-pipeline.png" alt="pptxtractionXL: How it works: a text pass and a vision pass read each lecture, and a concept is kept only when both agree." loading="lazy"></a><figcaption>How it works: a text pass and a vision pass read each lecture, and a concept is kept only when both agree.</figcaption></figure>
+  <figure class="arch"><a href="../assets/img/projects/pptxtractionxl-ablation.png"><img src="../assets/img/projects/pptxtractionxl-ablation.png" alt="pptxtractionXL: Ablation: how far F1 falls when each part of the pipeline is removed." loading="lazy"></a><figcaption>Ablation: how far F1 falls when each part of the pipeline is removed.</figcaption></figure>
+</main>
+<div class="search" id="search" role="dialog" aria-modal="true" aria-label="Search" hidden>
+  <div class="search-inner">
+    <div class="search-row">
+      <i class="bi bi-search" aria-hidden="true"></i>
+      <input id="search-input" type="search" placeholder="Search projects and experience" autocomplete="off" aria-label="Search">
+      <button type="button" class="search-close" aria-label="Close search">Close</button>
+    </div>
+    <ol class="search-results" id="search-results"></ol>
+  </div>
+</div>
+<script src="../assets/js/search-index.js"></script>
+<script src="../assets/js/search.js"></script>
+</body>
+</html>

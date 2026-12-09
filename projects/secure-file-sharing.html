@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Secure File Sharing System | Avinash Kottakota</title>
+<meta name="description" content="A file-sharing system built to resist eavesdropping, tampering, impersonation, and replay. I led the resource server. 98/100 on the implementation phase.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-root="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="bar-inner">
+    <a class="logo" href="../index.html">Avinash Kottakota</a>
+    <nav class="nav" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../experience.html">Experience</a>
+      <a href="../projects.html" aria-current="page">Projects</a>
+      <a href="../gallery.html">Gallery</a>
+    </nav>
+    <div class="tools">
+      <a href="https://www.linkedin.com/in/avinash-kottakota" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="https://github.com/Avicado21" aria-label="GitHub" title="GitHub"><i class="bi bi-github"></i></a>
+      <a href="../assets/Kottakota_Resume.pdf" aria-label="Resume (PDF)" title="Resume (PDF)"><i class="bi bi-file-earmark-person"></i></a>
+      <button type="button" class="search-open" aria-label="Search the site" title="Search (press /)"><i class="bi bi-search"></i></button>
+    </div>
+  </div>
+</header>
+<main id="main" class="detail">
+  <p class="back"><a href="../projects.html">All projects</a></p>
+  <h1>Secure File Sharing System</h1>
+  <p class="detail-sub">Cryptography and Network Security (CS 1653)</p>
+  <p class="published">Published <em>Spring 2026</em></p>
+  <a class="detail-shot" href="../assets/img/projects/secure-file-sharing-hero.svg"><img class="detail-thumb" src="../assets/img/projects/secure-file-sharing-hero.svg" alt="Diagram of a client and resource server connected by an encrypted channel, with the attacks the design defends against"></a>
+  <p class="context">Course project, 6-person team</p>
+  <p>On a six-person team, I led development of the resource server for a file-sharing system designed against an active attacker. It uses role-based access control over encrypted sessions (RSA-3072 and AES-256-GCM), signed challenge-response, and sequence-numbered messages to defend against eavesdropping, tampering, impersonation, and replay. The server stores only files that clients have already encrypted. The project scored 98/100 on its implementation phase.</p>
+  <p class="stack"><span>Built with</span> Python, RSA-3072, AES-256-GCM</p>
+</main>
+<div class="search" id="search" role="dialog" aria-modal="true" aria-label="Search" hidden>
+  <div class="search-inner">
+    <div class="search-row">
+      <i class="bi bi-search" aria-hidden="true"></i>
+      <input id="search-input" type="search" placeholder="Search projects and experience" autocomplete="off" aria-label="Search">
+      <button type="button" class="search-close" aria-label="Close search">Close</button>
+    </div>
+    <ol class="search-results" id="search-results"></ol>
+  </div>
+</div>
+<script src="../assets/js/search-index.js"></script>
+<script src="../assets/js/search.js"></script>
+</body>
+</html>
